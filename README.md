@@ -22,7 +22,7 @@ A modern, comprehensive activity recognition system that uses multiple machine l
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/activity-recognition-system.git
+   git clone https://github.com/kryptologyst/activity-recognition-system.git
    cd activity-recognition-system
    ```
 
